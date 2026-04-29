@@ -4,7 +4,7 @@ A lightweight, zero-dependency chat interface built in **Zig** that bridges a br
 
 ---
 
-![Granite Chat Demo](./docs/preview.jpg)
+![Granite Chat Demo](./docs/preview.png)
 
 ---
 
