@@ -156,4 +156,4 @@ To change `max_tokens` or `temperature`, edit the JSON body in `callLlm()` insid
 
 ## 📄 License
 
-MIT
+BSD-3-Clause
